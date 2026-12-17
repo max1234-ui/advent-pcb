@@ -8,3 +8,6 @@ here is the pcb in kicad
 
 and here is its schematic
 <img width="318" height="254" alt="Screenshot 2026-12-17 205229" src="https://github.com/user-attachments/assets/c2ced5df-f83d-4d3b-97d5-8ab9fc05b932" />
+
+The BOM should look something like this 
+<img width="1219" height="239" alt="Screenshot 2026-12-17 210240" src="https://github.com/user-attachments/assets/eeede1c5-9518-4e44-aaa2-9568b1705d52" />
